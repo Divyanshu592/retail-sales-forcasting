@@ -7,6 +7,14 @@ The project demonstrates an end-to-end ML workflow — from raw data ingestion a
 Retail sales data is highly volatile and influenced by temporal patterns.
 This project focuses on predicting daily revenue using historical transaction data and advanced feature engineering, achieving high predictive accuracy.
 
+## 🌐 Live Demo
+
+You can access the live application here:
+
+🔗 **[Click Here 👈](https://retail-sales-forcasting.streamlit.app/)**
+
+---
+
 ## 🔑 Key Highlights
 
 - Leakage-free ML pipeline
